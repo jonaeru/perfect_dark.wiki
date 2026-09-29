@@ -35,10 +35,7 @@ Download expires in 90 days by GitHub. If it has expired, you will need to build
 
 ## How to Play All in One Mod
 
-Last Updated: May 2, 2024
-
-MP Select Random Weapon Mod feature was removed in v0.3.0 because it was added to the game.  
-Also, the mod folder "mod_pd+_solos_gex" was renamed to "mod_allinone".
+Last Updated: September 30, 2026
 
 1. Download the latest release files  
    https://github.com/jonaeru/perfect_dark/releases/tag/allinone-latest
@@ -56,12 +53,9 @@ Also, the mod folder "mod_pd+_solos_gex" was renamed to "mod_allinone".
    ![image](https://github.com/user-attachments/assets/47a0d3ba-b2d1-4692-a05b-adb64f28d492)
 
 3. Download the mod folders  
-   Please download all_in_one_mods zip file.  
-   https://drive.google.com/drive/folders/1eo_SBUDaGa4LNByWj8fbiWrr8ny471Hf
-
-   Or you can also use the mod folders created by Atari-Dude.  
-   Atari-Dude mods are updated frequently, so it is recommended to check back periodically.  
-   https://drive.google.com/file/d/1wNugFKl-ITXsz7wyjVzbVJgQwDub1Nb_/view?usp=sharing
+   Please download mod folders created by Atari-Dude.  
+   This mod files are updated frequently, so it is recommended to check back periodically.  
+   https://drive.google.com/file/d/1aO7p_6FIX2x686qkPdm_xXPOr5m_HkkZ/view?usp=sharing
 
 4. Unzip the zip file and place the "mods" folder as is  
    ![image](https://github.com/user-attachments/assets/4d294f49-eba4-444b-b2c3-ab377cdcb69e)
