@@ -61,7 +61,7 @@ Last Updated: September 30, 2026
    ![image](https://github.com/user-attachments/assets/4d294f49-eba4-444b-b2c3-ab377cdcb69e)
 
 5. Run the bat file  
-   Note: The 64-bit version has just been created, and the 32-bit version is relatively more stable.  
+   Note: The 32-bit version is not currently included  
    ![image](https://github.com/user-attachments/assets/68daf750-139c-4ff2-9465-5251805987ff)
 
 6. No problem if the following are output to `pd.log`  
