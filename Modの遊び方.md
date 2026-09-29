@@ -38,7 +38,7 @@ All in One Modについては、Releaseページを用意したので有効期�
 
 ## All in One Modの遊び方
 
-最終更新日：2025/05/02
+最終更新日：2026/09/30
 
 1. 最新のリリースファイルのダウンロード  
    以下URLより、最新のリリースファイルをダウンロードしてください。  
@@ -57,13 +57,10 @@ All in One Modについては、Releaseページを用意したので有効期�
    ![image](https://github.com/user-attachments/assets/47a0d3ba-b2d1-4692-a05b-adb64f28d492)
 
 3. Modファイルをダウンロード  
-   以下URLより、最新の「all_in_one_mods」のzipファイルをダウンロードしてください。  
-   https://drive.google.com/drive/folders/1eo_SBUDaGa4LNByWj8fbiWrr8ny471Hf
+   以下URLより、Atari-Dude氏が作成しているModファイルをダウンロードしてください。
+   https://drive.google.com/file/d/1aO7p_6FIX2x686qkPdm_xXPOr5m_HkkZ/view?usp=sharing
 
-   もしくは、Atari-Dude氏が作成しているModファイルも使用可能です。（定期的に更新されています）  
-   https://drive.google.com/file/d/1wNugFKl-ITXsz7wyjVzbVJgQwDub1Nb_/view?usp=sharing
-
-4. 「all_in_one_mods」のzipファイルを展開し、「mods」フォルダを配置  
+4. zipファイルを展開し、「mods」フォルダを配置  
    ![image](https://github.com/user-attachments/assets/4d294f49-eba4-444b-b2c3-ab377cdcb69e)
 
 5. バッチファイルを実行  
