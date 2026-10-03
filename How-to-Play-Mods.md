@@ -37,7 +37,7 @@ Download expires in 90 days by GitHub. If it has expired, you will need to build
 
 Last Updated: October 3, 2026
 
-1. Before continuing, it's recommended that you make a backup of your existing save files, and store them separate from your AIO installation directory.  
+1. **Before continuing, it's recommended that you make a backup of your existing save files, and store them separate from your AIO installation directory.**  
 Such save files may include:  
 eeprom.bin  
 mpsetups.bin  
