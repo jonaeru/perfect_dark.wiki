@@ -38,37 +38,48 @@ All in One Modについては、Releaseページを用意したので有効期�
 
 ## All in One Modの遊び方
 
-最終更新日：2026/09/30
+最終更新日：2026/10/03
 
-1. 最新のリリースファイルのダウンロード  
+1. セーブ・設定ファイルのバックアップ  
+   作業前に以下のファイルをバックアップすることを推奨します。  
+   eeprom.bin：メインのセーブデータ  
+   mpsetups.bin：コンバット・シミュレータのゲーム設定のセーブデータ  
+   mpplayers.bin：コンバット・シミュレータの個人設定のセーブデータ    
+   pd.ini：ゲーム設定ファイル  
+
+2. 最新のリリースファイルのダウンロード  
    以下URLより、最新のリリースファイルをダウンロードしてください。  
    https://github.com/jonaeru/perfect_dark/releases/tag/allinone-latest
    ![image](https://github.com/user-attachments/assets/64b3e09f-ca96-4486-b4c7-361f1de0d2c6)
 
-2. パーフェクトダークのROMを「data」フォルダに配置（※ビッグエンディアン形式であること）  
+3. パーフェクトダークのROMを「data」フォルダに配置（※ビッグエンディアン形式であること）  
    US: `Perfect Dark (U) (V1.1) [!].z64`  
    EU: `Perfect Dark (E) (M5) [!].z64`  
    JP: `Perfect Dark (J) [!].z64`
 
-3. パーフェクトダークのROMのファイル名を変更  
+4. パーフェクトダークのROMのファイル名を変更  
    US: `pd.ntsc-final.z64`  
    EU: `pd.pal-final.z64`  
    JP: `pd.jpn-final.z64`  
    ![image](https://github.com/user-attachments/assets/47a0d3ba-b2d1-4692-a05b-adb64f28d492)
 
-3. Modファイルをダウンロード  
+5. Modファイルをダウンロード  
    以下URLより、Atari-Dude氏が作成しているModファイルをダウンロードしてください。
    https://drive.google.com/file/d/1aO7p_6FIX2x686qkPdm_xXPOr5m_HkkZ/view?usp=sharing
 
-4. zipファイルを展開し、「mods」フォルダを配置  
+6. zipファイルを展開し、「mods」フォルダを配置  
    ![image](https://github.com/user-attachments/assets/4d294f49-eba4-444b-b2c3-ab377cdcb69e)
 
-5. バッチファイルを実行  
+7. セーブデータの引継ぎ  
+   既存のセーブデータ「eeprom.bin」をコピーする場合は、ゲーム起動前に行ってください。  
+   もし既に「mpsetups.bin」や「mpplayers.bin」が生成されている場合は削除してください。
+
+8. バッチファイルを実行  
    該当の言語のファイルを実行してください。（exeファイルではなくbatファイルを実行してください）  
    ※現在32ビット版は含めていません。  
    ![image](https://github.com/user-attachments/assets/68daf750-139c-4ff2-9465-5251805987ff)
 
-6. 「pd.log」の確認  
+9. 「pd.log」の確認  
    以下のログが出力されていれば問題ありません。  
    読み込みに失敗している場合は、エラーが出ます。
    ```
